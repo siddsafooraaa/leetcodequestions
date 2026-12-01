@@ -130,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0098-validate-binary-search-tree](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0098-validate-binary-search-tree) |
 | [0130-surrounded-regions](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0200-number-of-islands) |
+| [0207-course-schedule](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0207-course-schedule) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0257-binary-tree-paths](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0257-binary-tree-paths) |
@@ -178,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0130-surrounded-regions](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0200-number-of-islands) |
+| [0207-course-schedule](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0207-course-schedule) |
 | [0322-coin-change](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0322-coin-change) |
 | [0463-island-perimeter](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0463-island-perimeter) |
 | [0542-01-matrix](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0542-01-matrix) |
@@ -334,6 +336,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0207-course-schedule) |
 | [0547-number-of-provinces](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0547-number-of-provinces) |
 | [0785-is-graph-bipartite](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0785-is-graph-bipartite) |
 ## Matrix
@@ -508,4 +511,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0785-is-graph-bipartite) |
+## Topological Sort
+|  |
+| ------- |
+| [0207-course-schedule](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0207-course-schedule) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [0207-course-schedule](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0207-course-schedule) |
 <!---LeetCode Topics End-->
