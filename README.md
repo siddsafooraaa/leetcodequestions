@@ -161,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0001-two-sum) |
+| [0127-word-ladder](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0127-word-ladder) |
 | [0139-word-break](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0139-word-break) |
 | [0205-isomorphic-strings](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0205-isomorphic-strings) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -180,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0127-word-ladder](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0127-word-ladder) |
 | [0130-surrounded-regions](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0207-course-schedule) |
@@ -202,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0067-add-binary) |
 | [0072-edit-distance](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0072-edit-distance) |
 | [0115-distinct-subsequences](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0115-distinct-subsequences) |
+| [0127-word-ladder](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0127-word-ladder) |
 | [0139-word-break](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0139-word-break) |
 | [0205-isomorphic-strings](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0205-isomorphic-strings) |
 | [0257-binary-tree-paths](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0257-binary-tree-paths) |
@@ -537,4 +540,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0802-find-eventual-safe-states](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0802-find-eventual-safe-states) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0127-word-ladder](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->
