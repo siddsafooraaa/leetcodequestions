@@ -161,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0001-two-sum) |
+| [0126-word-ladder-ii](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0127-word-ladder) |
 | [0139-word-break](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0139-word-break) |
 | [0205-isomorphic-strings](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0205-isomorphic-strings) |
@@ -181,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0126-word-ladder-ii](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0127-word-ladder) |
 | [0130-surrounded-regions](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0200-number-of-islands) |
@@ -204,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0067-add-binary) |
 | [0072-edit-distance](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0072-edit-distance) |
 | [0115-distinct-subsequences](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0115-distinct-subsequences) |
+| [0126-word-ladder-ii](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0127-word-ladder) |
 | [0139-word-break](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0139-word-break) |
 | [0205-isomorphic-strings](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0205-isomorphic-strings) |
@@ -436,6 +439,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0126-word-ladder-ii](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0126-word-ladder-ii) |
 | [0257-binary-tree-paths](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0257-binary-tree-paths) |
 | [0494-target-sum](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0494-target-sum) |
 ## Longest Common Subsequence
@@ -545,5 +549,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bidirectional Search
 |  |
 | ------- |
+| [0126-word-ladder-ii](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->
