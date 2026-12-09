@@ -142,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0785-is-graph-bipartite) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0802-find-eventual-safe-states) |
 | [0951-flip-equivalent-binary-trees](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0951-flip-equivalent-binary-trees) |
 | [1020-number-of-enclaves](https://github.com/siddsafooraaa/leetcodequestions/tree/master/1020-number-of-enclaves) |
@@ -197,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0785-is-graph-bipartite) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0802-find-eventual-safe-states) |
 | [0994-rotting-oranges](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/siddsafooraaa/leetcodequestions/tree/master/1020-number-of-enclaves) |
@@ -325,6 +327,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0646-maximum-length-of-pair-chain](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0646-maximum-length-of-pair-chain) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0931-minimum-falling-path-sum](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0931-minimum-falling-path-sum) |
 | [1048-longest-string-chain](https://github.com/siddsafooraaa/leetcodequestions/tree/master/1048-longest-string-chain) |
 | [1143-longest-common-subsequence](https://github.com/siddsafooraaa/leetcodequestions/tree/master/1143-longest-common-subsequence) |
@@ -360,6 +363,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0210-course-schedule-ii](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0547-number-of-provinces) |
 | [0785-is-graph-bipartite](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0785-is-graph-bipartite) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0802-find-eventual-safe-states) |
 ## Matrix
 |  |
@@ -509,6 +513,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0506-relative-ranks](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0506-relative-ranks) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1046-last-stone-weight](https://github.com/siddsafooraaa/leetcodequestions/tree/master/1046-last-stone-weight) |
 | [1631-path-with-minimum-effort](https://github.com/siddsafooraaa/leetcodequestions/tree/master/1631-path-with-minimum-effort) |
 ## Prefix Sum
@@ -565,4 +570,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1631-path-with-minimum-effort](https://github.com/siddsafooraaa/leetcodequestions/tree/master/1631-path-with-minimum-effort) |
+## Shortest Path
+|  |
+| ------- |
+| [0787-cheapest-flights-within-k-stops](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0787-cheapest-flights-within-k-stops) |
 <!---LeetCode Topics End-->
