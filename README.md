@@ -146,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0778-swim-in-rising-water](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0787-cheapest-flights-within-k-stops) |
+| [0797-all-paths-from-source-to-target](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0797-all-paths-from-source-to-target) |
 | [0802-find-eventual-safe-states](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0802-find-eventual-safe-states) |
 | [0951-flip-equivalent-binary-trees](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0951-flip-equivalent-binary-trees) |
 | [1020-number-of-enclaves](https://github.com/siddsafooraaa/leetcodequestions/tree/master/1020-number-of-enclaves) |
@@ -207,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0778-swim-in-rising-water](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0787-cheapest-flights-within-k-stops) |
+| [0797-all-paths-from-source-to-target](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0797-all-paths-from-source-to-target) |
 | [0802-find-eventual-safe-states](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0802-find-eventual-safe-states) |
 | [0994-rotting-oranges](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/siddsafooraaa/leetcodequestions/tree/master/1020-number-of-enclaves) |
@@ -384,6 +386,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0743-network-delay-time](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0787-cheapest-flights-within-k-stops) |
+| [0797-all-paths-from-source-to-target](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0797-all-paths-from-source-to-target) |
 | [0802-find-eventual-safe-states](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0802-find-eventual-safe-states) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/siddsafooraaa/leetcodequestions/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/siddsafooraaa/leetcodequestions/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
@@ -481,6 +484,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0126-word-ladder-ii](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0126-word-ladder-ii) |
 | [0257-binary-tree-paths](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0257-binary-tree-paths) |
 | [0494-target-sum](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0494-target-sum) |
+| [0797-all-paths-from-source-to-target](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0797-all-paths-from-source-to-target) |
 ## Longest Common Subsequence
 |  |
 | ------- |
@@ -582,6 +586,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0207-course-schedule) |
+| [0797-all-paths-from-source-to-target](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0797-all-paths-from-source-to-target) |
 ## Kosaraju's Algorithm
 |  |
 | ------- |
