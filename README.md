@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0063-unique-paths-ii](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0066-plus-one) |
+| [0078-subsets](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0078-subsets) |
 | [0119-pascals-triangle-ii](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0119-pascals-triangle-ii) |
 | [0120-triangle](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -261,6 +262,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0067-add-binary) |
+| [0078-subsets](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0078-subsets) |
 | [0342-power-of-four](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0342-power-of-four) |
 | [0389-find-the-difference](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0389-find-the-difference) |
 ## Simulation
@@ -492,6 +494,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0078-subsets](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0078-subsets) |
 | [0126-word-ladder-ii](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0126-word-ladder-ii) |
 | [0257-binary-tree-paths](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0257-binary-tree-paths) |
 | [0494-target-sum](https://github.com/siddsafooraaa/leetcodequestions/tree/master/0494-target-sum) |
